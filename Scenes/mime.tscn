@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://yrulu2b4gghe"]
+
+[ext_resource type="Script" uid="uid://dsvlvwaxssd1p" path="res://Scripts/mime.gd" id="1_j28vl"]
+[ext_resource type="Script" uid="uid://c5xatmmjoffac" path="res://Scripts/mime (2).gd" id="1_yuocx"]
+[ext_resource type="Texture2D" uid="uid://bugsfnk55kfik" path="res://Assets/tempMime.png" id="2_yuocx"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_hn37m"]
+radius = 21.023796
+
+[node name="Mime" type="Node2D" unique_id=1896547150]
+script = ExtResource("1_yuocx")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1388098692]
+script = ExtResource("1_j28vl")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=681590846]
+shape = SubResource("CircleShape2D_hn37m")
+
+[node name="Sprite2D" type="Sprite2D" parent="Area2D" unique_id=1733140273]
+position = Vector2(0, 1)
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("2_yuocx")

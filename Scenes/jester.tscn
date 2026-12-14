@@ -1,0 +1,10 @@
+[gd_scene load_steps=0 format=3 uid="uid://d2alqpkqwcgb5"]
+
+[ext_resource type="Script" uid="uid://bv7afihjydvvb" path="res://Scripts/jester.gd" id="1_mb4xb"]
+[ext_resource type="Texture2D" uid="uid://c2vsimstkt7ud" path="res://Assets/Jester.webp" id="2_8u4kt"]
+
+[node name="Jester" type="Node2D" unique_id=1896759146]
+script = ExtResource("1_mb4xb")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1019076923]
+texture = ExtResource("2_8u4kt")

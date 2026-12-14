@@ -1,0 +1,140 @@
+[gd_scene load_steps=0 format=3 uid="uid://dfa70j3h36kav"]
+
+[ext_resource type="Script" uid="uid://bdofadyux6egp" path="res://Scripts/left_door.gd" id="1_5t6iw"]
+[ext_resource type="Texture2D" uid="uid://blh0dap6pyse5" path="res://Assets/Door_R-ezgif.com-webp-to-gif-converter.png" id="2_e1ipl"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2ansp"]
+atlas = ExtResource("2_e1ipl")
+region = Rect2(0, 0, 248, 720)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jkkvs"]
+atlas = ExtResource("2_e1ipl")
+region = Rect2(248, 0, 248, 720)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hdul3"]
+atlas = ExtResource("2_e1ipl")
+region = Rect2(496, 0, 248, 720)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wnf2r"]
+atlas = ExtResource("2_e1ipl")
+region = Rect2(744, 0, 248, 720)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a05dj"]
+atlas = ExtResource("2_e1ipl")
+region = Rect2(992, 0, 248, 720)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1h1om"]
+atlas = ExtResource("2_e1ipl")
+region = Rect2(1240, 0, 248, 720)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iyu5t"]
+atlas = ExtResource("2_e1ipl")
+region = Rect2(1488, 0, 248, 720)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8v5xr"]
+atlas = ExtResource("2_e1ipl")
+region = Rect2(0, 720, 248, 720)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6ml4t"]
+atlas = ExtResource("2_e1ipl")
+region = Rect2(248, 720, 248, 720)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cxw21"]
+atlas = ExtResource("2_e1ipl")
+region = Rect2(496, 720, 248, 720)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xmtl5"]
+atlas = ExtResource("2_e1ipl")
+region = Rect2(744, 720, 248, 720)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l0ytp"]
+atlas = ExtResource("2_e1ipl")
+region = Rect2(992, 720, 248, 720)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xux8h"]
+atlas = ExtResource("2_e1ipl")
+region = Rect2(1240, 720, 248, 720)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_de3jl"]
+atlas = ExtResource("2_e1ipl")
+region = Rect2(1488, 720, 248, 720)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pgnvs"]
+atlas = ExtResource("2_e1ipl")
+region = Rect2(0, 1440, 248, 720)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o8n38"]
+atlas = ExtResource("2_e1ipl")
+region = Rect2(248, 1440, 248, 720)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jlsg8"]
+atlas = ExtResource("2_e1ipl")
+region = Rect2(496, 1440, 248, 720)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_hn37m"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2ansp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jkkvs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hdul3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wnf2r")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a05dj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1h1om")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_iyu5t")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8v5xr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6ml4t")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cxw21")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xmtl5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_l0ytp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xux8h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_de3jl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pgnvs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_o8n38")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jlsg8")
+}],
+"loop": 0,
+"name": &"LeftDoorClose",
+"speed": 60.0
+}]
+
+[node name="Door" type="Node2D" unique_id=2055451928]
+scale = Vector2(-1, 1)
+script = ExtResource("1_5t6iw")
+
+[node name="LeftDoorSprite" type="AnimatedSprite2D" parent="." unique_id=410117644]
+use_parent_material = true
+sprite_frames = SubResource("SpriteFrames_hn37m")
+animation = &"LeftDoorClose"

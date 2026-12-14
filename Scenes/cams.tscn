@@ -1,0 +1,355 @@
+[gd_scene format=3 uid="uid://b14n5bkiktsp4"]
+
+[ext_resource type="Script" uid="uid://dcq8abhj6gk5c" path="res://Scripts/cams.gd" id="1_jq1mh"]
+[ext_resource type="Texture2D" uid="uid://cv53u1h6lv70c" path="res://Assets/LeftHallCams.webp" id="2_pedkf"]
+[ext_resource type="Texture2D" uid="uid://1sh6ixsufyfb" path="res://Assets/RightHallCams.png" id="3_wrdw2"]
+[ext_resource type="Texture2D" uid="uid://b0y3ctr36j7xy" path="res://Assets/newCam3.webp" id="4_0dijl"]
+[ext_resource type="Texture2D" uid="uid://civ5pqfccnj2c" path="res://Assets/Vents_resolutioned-3.png-1.png.png" id="6_13ipj"]
+[ext_resource type="Texture2D" uid="uid://cj8veja5plfan" path="res://Assets/DinigRoomCAms.webp" id="6_ibvqs"]
+[ext_resource type="Script" uid="uid://btd02x7ihm2ab" path="res://Scripts/music_box_control.gd" id="6_ip7df"]
+[ext_resource type="Texture2D" uid="uid://b7ee5yi8mkjwl" path="res://Assets/newStage.webp" id="7_0dijl"]
+[ext_resource type="Texture2D" uid="uid://bwlli6en0oj8u" path="res://Assets/ratSprite.webp" id="7_b0y37"]
+[ext_resource type="Texture2D" uid="uid://cwrn6brgh0lya" path="res://Assets/DinigRoomCAms-1.png.png" id="7_bp15e"]
+[ext_resource type="Texture2D" uid="uid://cw3mrkyfye280" path="res://Assets/RoomCams.webp" id="8_pev0s"]
+[ext_resource type="Script" uid="uid://xdhaiwixd2v7" path="res://Scripts/vent_snare.gd" id="9_13ipj"]
+[ext_resource type="Texture2D" uid="uid://b6epq5ab7x78g" path="res://Assets/rattrap.webp" id="10_lkemf"]
+[ext_resource type="Texture2D" uid="uid://diq8ut27wpl1x" path="res://Assets/Bear5.webp" id="11_bp15e"]
+[ext_resource type="Texture2D" uid="uid://3liteo7lpsnp" path="res://Assets/CamsLayout-1.png.png" id="11_ibvqs"]
+[ext_resource type="Texture2D" uid="uid://wp5r1lfbkkoq" path="res://Assets/Cam1.png" id="12_bp15e"]
+[ext_resource type="Texture2D" uid="uid://cy7xbofu6lpy0" path="res://Assets/Cam2.png" id="13_pev0s"]
+[ext_resource type="Script" uid="uid://xv2khl34ddm2" path="res://Scripts/ventAI.gd" id="13_wr4he"]
+[ext_resource type="Script" uid="uid://iwsxbxpglkcy" path="res://Scripts/cockroach.gd" id="14_b0y37"]
+[ext_resource type="Texture2D" uid="uid://dt4kdm03wncjw" path="res://Assets/Cam3.webp" id="15_ew50o"]
+[ext_resource type="Texture2D" uid="uid://b8q1bo8gaempy" path="res://Assets/Cam4.webp" id="16_0dijl"]
+[ext_resource type="Texture2D" uid="uid://dgvgugxyvb6td" path="res://Assets/Cam5.webp" id="17_p0naf"]
+[ext_resource type="Texture2D" uid="uid://do3p82jbxhoy0" path="res://Assets/Cam6.webp" id="18_qxfo5"]
+[ext_resource type="Texture2D" uid="uid://u7ujkjacctr3" path="res://Assets/Cam7.webp" id="19_b73s0"]
+[ext_resource type="Texture2D" uid="uid://cj5c1dp3iiie1" path="res://Assets/RatNew.webp" id="23_ew50o"]
+[ext_resource type="Texture2D" uid="uid://b65do5ywf08b2" path="res://Assets/cockroachNew.webp" id="24_ew50o"]
+[ext_resource type="AudioStream" uid="uid://c4n0iap8gsjfn" path="res://Assets/bonk-sound-effect-128-ytshorts.savetube.me.mp3" id="27_0dijl"]
+
+[sub_resource type="Shader" id="Shader_vents"]
+code = "shader_type canvas_item;
+
+void fragment() {
+	vec3 background = texelFetch(TEXTURE, ivec2(0), 0).rgb;
+	if (distance(texture(TEXTURE, UV).rgb, background) < 0.015) {
+		COLOR.rgb = vec3(0.0);
+	}
+}
+"
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_vents"]
+shader = SubResource("Shader_vents")
+
+[node name="CamSystem" type="CanvasLayer" unique_id=1038132284]
+layer = 10
+script = ExtResource("1_jq1mh")
+camera_backgrounds = Array[Texture2D]([ExtResource("2_pedkf"), ExtResource("3_wrdw2"), ExtResource("4_0dijl"), ExtResource("6_ibvqs"), ExtResource("7_bp15e"), ExtResource("7_0dijl"), ExtResource("8_pev0s"), ExtResource("6_13ipj")])
+vent_material = SubResource("ShaderMaterial_vents")
+
+[node name="CameraMain" type="Control" parent="." unique_id=1248829986]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="CamDisplay" type="TextureRect" parent="CameraMain" unique_id=890652400]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+expand_mode = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="Sally" type="TextureRect" parent="CameraMain" unique_id=580247786]
+layout_mode = 0
+offset_left = 300.0
+offset_top = 150.0
+offset_right = 931.6666
+offset_bottom = 750.0
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("7_b0y37")
+
+[node name="Bear5" type="TextureRect" parent="CameraMain" unique_id=2010919057]
+layout_mode = 0
+offset_left = 500.0
+offset_right = 1100.0
+offset_bottom = 800.0
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("11_bp15e")
+
+[node name="CamLabel" type="Label" parent="CameraMain" unique_id=614377404]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -37.0
+offset_top = -98.0
+offset_right = 37.0
+offset_bottom = -75.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="CamLayoutFrame" type="TextureRect" parent="CameraMain" unique_id=1195642670]
+layout_mode = 0
+offset_left = 781.0
+offset_top = 201.0
+offset_right = 1641.0
+offset_bottom = 1061.0
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("11_ibvqs")
+
+[node name="camsPanel" type="Panel" parent="CameraMain" unique_id=1960566085]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Cam1" type="TextureButton" parent="CameraMain/camsPanel" unique_id=1448073699]
+layout_mode = 0
+offset_left = 868.0
+offset_top = 488.0
+offset_right = 990.0
+offset_bottom = 572.0
+scale = Vector2(0.4, 0.4)
+texture_normal = ExtResource("12_bp15e")
+
+[node name="Cam2" type="TextureButton" parent="CameraMain/camsPanel" unique_id=1569629977]
+layout_mode = 0
+offset_left = 1062.0
+offset_top = 493.0
+offset_right = 1184.0
+offset_bottom = 577.0
+scale = Vector2(0.4, 0.4)
+texture_normal = ExtResource("13_pev0s")
+
+[node name="Cam3" type="TextureButton" parent="CameraMain/camsPanel" unique_id=1474911139]
+layout_mode = 0
+offset_left = 824.0
+offset_top = 433.0
+offset_right = 967.0
+offset_bottom = 530.0
+scale = Vector2(0.4, 0.4)
+texture_normal = ExtResource("15_ew50o")
+
+[node name="Cam4" type="TextureButton" parent="CameraMain/camsPanel" unique_id=281874152]
+layout_mode = 0
+offset_left = 904.0
+offset_top = 331.0
+offset_right = 1046.0
+offset_bottom = 429.0
+scale = Vector2(0.4, 0.4)
+texture_normal = ExtResource("16_0dijl")
+
+[node name="Cam5" type="TextureButton" parent="CameraMain/camsPanel" unique_id=2087107784]
+layout_mode = 0
+offset_left = 1013.0
+offset_top = 332.0
+offset_right = 1156.0
+offset_bottom = 430.0
+scale = Vector2(0.4, 0.4)
+texture_normal = ExtResource("17_p0naf")
+
+[node name="Cam6" type="TextureButton" parent="CameraMain/camsPanel" unique_id=1313813236]
+layout_mode = 0
+offset_left = 824.0
+offset_top = 361.0
+offset_right = 967.0
+offset_bottom = 458.0
+scale = Vector2(0.4, 0.4)
+texture_normal = ExtResource("18_qxfo5")
+
+[node name="Cam7" type="TextureButton" parent="CameraMain/camsPanel" unique_id=17956865]
+layout_mode = 0
+offset_left = 959.0
+offset_top = 197.0
+offset_right = 1102.0
+offset_bottom = 295.0
+scale = Vector2(0.4, 0.4)
+texture_normal = ExtResource("19_b73s0")
+
+[node name="Control" type="Control" parent="CameraMain" unique_id=843012017]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("6_ip7df")
+metadata/_edit_lock_ = true
+
+[node name="Button" type="Button" parent="CameraMain/Control" unique_id=209400293]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -152.0
+offset_top = 100.0
+offset_right = -52.0
+offset_bottom = 131.0
+grow_horizontal = 0
+focus_mode = 0
+text = "Wind box"
+
+[node name="ProgressBar" type="ProgressBar" parent="CameraMain/Control" unique_id=968240855]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -152.0
+offset_top = 50.0
+offset_right = -52.0
+offset_bottom = 77.0
+grow_horizontal = 0
+show_percentage = false
+
+[node name="GridContainer" type="GridContainer" parent="CameraMain" unique_id=1936658417]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -152.0
+offset_top = -98.0
+offset_right = -52.0
+offset_bottom = 2.0
+grow_horizontal = 0
+grow_vertical = 0
+metadata/_edit_lock_ = true
+
+[node name="Cams" type="Button" parent="CameraMain/GridContainer" unique_id=1055834737]
+layout_mode = 2
+text = "Cams"
+
+[node name="Vents" type="Button" parent="CameraMain/GridContainer" unique_id=1846669784]
+layout_mode = 2
+text = "Vents"
+
+[node name="PullUpCams" type="Button" parent="." unique_id=342856409]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -279.0
+offset_top = -36.0
+offset_right = 277.0
+grow_horizontal = 2
+grow_vertical = 0
+focus_mode = 0
+metadata/_edit_lock_ = true
+
+[node name="Panel" type="Panel" parent="." unique_id=1773551436]
+self_modulate = Color(1, 1, 1, 0)
+offset_right = 1152.0
+offset_bottom = 648.0
+mouse_filter = 2
+script = ExtResource("9_13ipj")
+metadata/_edit_lock_ = true
+
+[node name="VentNode1" type="Button" parent="Panel" unique_id=424026748]
+layout_mode = 0
+offset_left = 446.0
+offset_top = 160.0
+offset_right = 486.0
+offset_bottom = 200.0
+
+[node name="Snarebadge" type="TextureRect" parent="Panel/VentNode1" unique_id=2065352885]
+visible = false
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("10_lkemf")
+expand_mode = 1
+
+[node name="VentNode2" type="Button" parent="Panel" unique_id=1196746983]
+layout_mode = 0
+offset_left = 446.0
+offset_top = 240.0
+offset_right = 486.0
+offset_bottom = 280.0
+
+[node name="Snarebadge" type="TextureRect" parent="Panel/VentNode2" unique_id=453719142]
+visible = false
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("10_lkemf")
+expand_mode = 1
+
+[node name="VentNode3" type="Button" parent="Panel" unique_id=878356665]
+layout_mode = 0
+offset_left = 446.0
+offset_top = 320.0
+offset_right = 486.0
+offset_bottom = 360.0
+
+[node name="Snarebadge" type="TextureRect" parent="Panel/VentNode3" unique_id=1687572954]
+visible = false
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("10_lkemf")
+expand_mode = 1
+
+[node name="VentLabel" type="Label" parent="Panel" unique_id=837354162]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -52.5
+offset_top = 50.0
+offset_right = 52.5
+offset_bottom = 73.0
+grow_horizontal = 2
+text = "VENT SYSTEM"
+
+[node name="Rat" type="TextureRect" parent="Panel" unique_id=1140040938]
+layout_mode = 0
+offset_left = 410.0
+offset_top = 40.0
+offset_right = 495.0
+offset_bottom = 125.0
+mouse_filter = 2
+texture = ExtResource("23_ew50o")
+expand_mode = 1
+
+[node name="Cockroach" type="TextureRect" parent="Panel" unique_id=2046460668]
+layout_mode = 0
+offset_left = 726.0
+offset_top = 134.0
+offset_right = 795.0
+offset_bottom = 203.0
+mouse_filter = 2
+texture = ExtResource("24_ew50o")
+expand_mode = 1
+
+[node name="Rat" type="Control" parent="." unique_id=753336783 node_paths=PackedStringArray("vent_buttons")]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("13_wr4he")
+vent_buttons = [NodePath("../Panel/VentNode1"), NodePath("../Panel/VentNode2"), NodePath("../Panel/VentNode3")]
+metadata/_edit_lock_ = true
+
+[node name="Cockroach" type="Control" parent="." unique_id=1973122465]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("14_b0y37")
+metadata/_edit_lock_ = true
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1719660184]
+stream = ExtResource("27_0dijl")

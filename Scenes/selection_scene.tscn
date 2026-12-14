@@ -1,0 +1,62 @@
+[gd_scene format=3 uid="uid://ckqodjlmg3g5a"]
+
+[ext_resource type="Script" uid="uid://b5pn2l3yiifkr" path="res://Scenes/selection_scene.gd" id="1_yebrw"]
+[ext_resource type="AudioStream" uid="uid://bwohqclgy2i0b" path="res://Assets/My Project.mp3" id="2_7b4lk"]
+
+[node name="SelectionScene" type="CenterContainer" unique_id=1942551322]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("1_yebrw")
+
+[node name="Menu" type="VBoxContainer" parent="." unique_id=479017041]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Title" type="Label" parent="Menu" unique_id=834945006]
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "SELECT CHARACTERS"
+horizontal_alignment = 1
+
+[node name="Grid" type="GridContainer" parent="Menu" unique_id=886086752]
+layout_mode = 2
+theme_override_constants/h_separation = 4
+theme_override_constants/v_separation = 4
+columns = 6
+
+[node name="Description" type="Label" parent="Menu" unique_id=1249257496]
+custom_minimum_size = Vector2(0, 90)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.95, 0.7, 1)
+theme_override_font_sizes/font_size = 20
+text = "Select a character to see how to survive."
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Actions" type="HBoxContainer" parent="Menu" unique_id=1809910679]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Back" type="Button" parent="Menu/Actions" unique_id=2058681980]
+custom_minimum_size = Vector2(168, 48)
+layout_mode = 2
+text = "Back"
+
+[node name="Count" type="Label" parent="Menu/Actions" unique_id=657736294]
+layout_mode = 2
+size_flags_horizontal = 3
+horizontal_alignment = 1
+
+[node name="Start" type="Button" parent="Menu/Actions" unique_id=1877092570]
+custom_minimum_size = Vector2(168, 48)
+layout_mode = 2
+disabled = true
+text = "Start Night"
+
+[node name="MyProject" type="AudioStreamPlayer" parent="." unique_id=1297145763]
+stream = ExtResource("2_7b4lk")
+
+[node name="ClickStfx" type="AudioStreamPlayer2D" parent="." unique_id=1388270065]
+stream = ExtResource("2_7b4lk")

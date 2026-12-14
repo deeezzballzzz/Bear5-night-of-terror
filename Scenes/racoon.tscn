@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://cix1fab8xfrvv"]
+
+[ext_resource type="Script" uid="uid://b88rkf132snww" path="res://Scripts/racoon.gd" id="1_rxqbo"]
+[ext_resource type="Texture2D" uid="uid://dvb3coabldxlo" path="res://Assets/RacoonNewDoor.webp" id="2_rxqbo"]
+[ext_resource type="AudioStream" uid="uid://c4n0iap8gsjfn" path="res://Assets/bonk-sound-effect-128-ytshorts.savetube.me.mp3" id="3_odxir"]
+[ext_resource type="AudioStream" uid="uid://bt5pw2d4vfw2y" path="res://Assets/fnaf-1-sound-effect-animatronic-at-door-128-ytshorts.savetube.me.mp3" id="4_pe4ui"]
+[ext_resource type="AudioStream" uid="uid://bbro8fkfhdgcu" path="res://Assets/fnaf-2-ambience-hallway-noise-sound-effect-128-ytshorts.savetube.me.mp3" id="5_7bbp3"]
+
+[node name="Racoon" type="Node2D" unique_id=1729737293]
+script = ExtResource("1_rxqbo")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1352355307]
+texture = ExtResource("2_rxqbo")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=487634050]
+stream = ExtResource("3_odxir")
+
+[node name="SpawnLeft" type="AudioStreamPlayer2D" parent="." unique_id=717371855]
+stream = ExtResource("4_pe4ui")
+
+[node name="SpawnRight" type="AudioStreamPlayer2D" parent="." unique_id=999489662]
+stream = ExtResource("5_7bbp3")

@@ -1,0 +1,60 @@
+[gd_scene format=3 uid="uid://bo78p0csofeow"]
+
+[ext_resource type="Script" uid="uid://co7yvltg6tfgx" path="res://Scripts/front_office.gd" id="1_cwqfi"]
+[ext_resource type="Texture2D" uid="uid://gev5t3vc0oxs" path="res://Assets/blackScreen.png" id="2_g8dmx"]
+[ext_resource type="Texture2D" uid="uid://duoawj06cpy32" path="res://addons/Desk-detailed.png" id="3_g8dmx"]
+[ext_resource type="Texture2D" uid="uid://cgmjlkj4rtk8w" path="res://Assets/office_wide-1.png (2).png" id="3_raicm"]
+
+[sub_resource type="Shader" id="hall_shadows"]
+code = "shader_type canvas_item;
+render_mode unshaded;
+
+uniform vec4 hall_color : source_color = vec4(0.135, 0.125, 0.12, 1.0);
+varying vec2 office_pos;
+
+void vertex() {
+    office_pos = VERTEX * vec2(11.0, 9.209458) + vec2(11.5, -20.5);
+}
+
+void fragment() {
+    // Mirror the two pools of light around the center of the office art.
+    vec2 p = office_pos - vec2(16.0, -32.0);
+    float u = (abs(p.x) - 597.4) / 244.24;
+    float v = (p.y - mix(833.0, 778.4, u)) / mix(599.0, 895.4, u);
+    float radius = length(vec2(u - 0.5, v + 0.55) * 2.0);
+    float glow = 1.0 - smoothstep(0.06, 1.23, radius);
+    COLOR = vec4(hall_color.rgb * glow, 1.0);
+}"
+
+[sub_resource type="ShaderMaterial" id="hall_material"]
+shader = SubResource("hall_shadows")
+shader_parameter/hall_color = Color(0.135, 0.125, 0.12, 1)
+
+[node name="FrontOffice" type="Node2D" unique_id=1105635595]
+script = ExtResource("1_cwqfi")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1949761567]
+z_index = -2
+material = SubResource("hall_material")
+position = Vector2(11.5000305, -20.50003)
+scale = Vector2(10.999999, 9.209458)
+texture = ExtResource("2_g8dmx")
+
+[node name="Background" type="Node2D" parent="." unique_id=1314258648]
+
+[node name="Sprite2D" type="Sprite2D" parent="Background" unique_id=512039929]
+position = Vector2(16, -32)
+scale = Vector2(1.146667, 1.56)
+texture = ExtResource("3_raicm")
+
+[node name="Midground" type="Node2D" parent="." unique_id=2019653462]
+
+[node name="Sprite2D" type="Sprite2D" parent="Midground" unique_id=898465465]
+texture_filter = 1
+position = Vector2(0, 350)
+scale = Vector2(4, 6)
+texture = ExtResource("3_g8dmx")
+region_enabled = true
+region_rect = Rect2(25, 176, 206, 79)
+
+[node name="Foreground" type="Node2D" parent="." unique_id=46842375]

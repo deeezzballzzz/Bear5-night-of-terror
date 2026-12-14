@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://daxfkuplxefnh"]
+
+[ext_resource type="Script" uid="uid://4h5btxmf3eqg" path="res://Scripts/back_office.gd" id="1_mdaho"]
+[ext_resource type="Texture2D" uid="uid://bx6vp5kqfu1kr" path="res://Assets/backOffice.webp" id="2_6tclc"]
+
+[sub_resource type="Gradient" id="Gradient_jbexl"]
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_6tclc"]
+gradient = SubResource("Gradient_jbexl")
+
+[node name="BackOffice" type="Node2D" unique_id=79845834]
+script = ExtResource("1_mdaho")
+
+[node name="Background" type="Node2D" parent="." unique_id=857122248]
+metadata/_edit_lock_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="Background" unique_id=1088118152]
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("2_6tclc")
+metadata/_edit_lock_ = true
+
+[node name="Midground" type="Node2D" parent="." unique_id=934507519]
+
+[node name="Foreground" type="Node2D" parent="." unique_id=1692293746]
+
+[node name="Light" type="PointLight2D" parent="." unique_id=192949091]
+visible = false
+position = Vector2(75, -458)
+rotation = 0.43633232
+scale = Vector2(4.6599164, 0.80442256)
+texture = SubResource("GradientTexture2D_6tclc")
+offset = Vector2(0, 200)
+texture_scale = 0.69
+
+[node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=858283659]
+color = Color(0.016551703, 0.016551733, 0.016551709, 1)

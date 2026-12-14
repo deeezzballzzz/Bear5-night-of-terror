@@ -1,0 +1,436 @@
+[gd_scene format=3 uid="uid://bbw0mc3d1ci3b"]
+
+[ext_resource type="Script" uid="uid://cy5etor7fvpg7" path="res://Scripts/main_game.gd" id="1_0e3vx"]
+[ext_resource type="PackedScene" uid="uid://bo78p0csofeow" path="res://Scenes/front_office.tscn" id="1_l756w"]
+[ext_resource type="PackedScene" uid="uid://daxfkuplxefnh" path="res://Scenes/back_office.tscn" id="2_pu3va"]
+[ext_resource type="PackedScene" uid="uid://dnm4mxbrfnhhs" path="res://Scenes/RightDoor.tscn" id="3_bb2iq"]
+[ext_resource type="PackedScene" uid="uid://c8n0cy4vpki3" path="res://Scenes/phantom_bear_5.tscn" id="3_vt8ts"]
+[ext_resource type="PackedScene" uid="uid://b75tr2tbbmiuq" path="res://Scenes/sally_mouse.tscn" id="4_0xqxu"]
+[ext_resource type="Script" uid="uid://c8tj3y261tn0n" path="res://Scripts/panning.gd" id="4_6j5ir"]
+[ext_resource type="PackedScene" uid="uid://cix1fab8xfrvv" path="res://Scenes/racoon.tscn" id="4_18r40"]
+[ext_resource type="PackedScene" uid="uid://yrulu2b4gghe" path="res://Scenes/mime.tscn" id="5_mgc0q"]
+[ext_resource type="Texture2D" uid="uid://m4a4lggr55e1" path="res://Scripts/00 (1).png" id="6_vvhy6"]
+[ext_resource type="Texture2D" uid="uid://bqr16ybnjybef" path="res://Scripts/01 (2).png" id="7_ns551"]
+[ext_resource type="Texture2D" uid="uid://bg3wsqrjr0as4" path="res://Scripts/02 (2).png" id="8_0bxlt"]
+[ext_resource type="PackedScene" uid="uid://dv42y2n4x5xpl" path="res://Scenes/Crab.tscn" id="8_c78sm"]
+[ext_resource type="Texture2D" uid="uid://bjxrpnt1cqyy5" path="res://Scripts/03 (2).png" id="9_58qbg"]
+[ext_resource type="Texture2D" uid="uid://cho1brse235dq" path="res://Scripts/04 (2).png" id="10_gnsnf"]
+[ext_resource type="Texture2D" uid="uid://dvggjjixxgm1o" path="res://Scripts/05 (2).png" id="11_06qyo"]
+[ext_resource type="PackedScene" uid="uid://d3683vwnnx6wr" path="res://Scenes/hackyMechanic.tscn" id="11_i47ox"]
+[ext_resource type="Texture2D" uid="uid://booppv548oukh" path="res://Scripts/06 (2).png" id="12_3bgrf"]
+[ext_resource type="Texture2D" uid="uid://id3c30tutnmh" path="res://Scripts/07 (2).png" id="13_vt8ts"]
+[ext_resource type="Texture2D" uid="uid://yahqgp8uk5ev" path="res://Scripts/08 (2).png" id="14_bbjgr"]
+[ext_resource type="Texture2D" uid="uid://chapa6ogaij14" path="res://Scripts/09 (2).png" id="15_jbexl"]
+[ext_resource type="Texture2D" uid="uid://15nwmbbfxmo4" path="res://Scripts/10 (2).png" id="16_sgmg2"]
+[ext_resource type="Texture2D" uid="uid://cbsrcqfg6lcbm" path="res://Scripts/11 (2).png" id="17_g6spl"]
+[ext_resource type="AudioStream" uid="uid://ds6eh7a4j4od0" path="res://Assets/fnaf-monitor-pulled-up-gaming-sound-effect-hd-128-ytshorts.savetube.me.mp3" id="18_h0kr5"]
+[ext_resource type="Script" uid="uid://bd1qllaexriu3" path="res://Scripts/animated_sprite_2d.gd" id="18_q6b2w"]
+[ext_resource type="AudioStream" uid="uid://c7emjwg03sdvd" path="res://Assets/fnaf-1-door-slamming-sound-effect-128-ytshorts.savetube.me.mp3" id="21_gy1md"]
+[ext_resource type="Texture2D" uid="uid://df6j56253rrdb" path="res://Assets/Sticky_note.webp" id="23_06qyo"]
+[ext_resource type="Script" uid="uid://cgpuoe4rnmj8y" path="res://Scripts/note.gd" id="24_3bgrf"]
+[ext_resource type="PackedScene" uid="uid://dyga5taqkixhi" path="res://Scenes/bear_5.tscn" id="25_g6spl"]
+[ext_resource type="PackedScene" uid="uid://b82e0jqqiud0v" path="res://Scenes/right_vent.tscn" id="27_e2wre"]
+[ext_resource type="Script" uid="uid://cjderbe1kk2pb" path="res://Scenes/power_system.gd" id="28_evlxa"]
+[ext_resource type="Texture2D" uid="uid://7i47hrswos5o" path="res://Assets/2d_lights_and_shadows_neutral_point_light.webp" id="30_bbjgr"]
+[ext_resource type="Texture2D" uid="uid://btps2mhkvj317" path="res://Assets/Usage-1.png (1).png" id="31_glqx2"]
+[ext_resource type="Script" uid="uid://c3xvhffb7te8t" path="res://Scripts/flash_light.gd" id="31_jbexl"]
+[ext_resource type="Texture2D" uid="uid://c5layo0ynyj3" path="res://Assets/Usage-1.png.png" id="32_gy1md"]
+[ext_resource type="Texture2D" uid="uid://b6pblbnqqopkl" path="res://Assets/Usage-1.png (2).png" id="33_h0kr5"]
+[ext_resource type="PackedScene" uid="uid://d2alqpkqwcgb5" path="res://Scenes/jester.tscn" id="33_nkab7"]
+[ext_resource type="Texture2D" uid="uid://co2ix2r7pxvax" path="res://Assets/Usage-1.png (3).png" id="34_8k7o2"]
+[ext_resource type="Script" uid="uid://bqgg5hvysnqre" path="res://Scripts/jumpscares.gd" id="34_q6b2w"]
+[ext_resource type="AudioStream" uid="uid://rkp66h235sow" path="res://Assets/My Project (1).mp3" id="37_3kmrm"]
+[ext_resource type="AudioStream" uid="uid://x00rbn6w6xv6" path="res://Assets/changing-camera-sound-from-fnaf-128-ytshorts.savetube.me.mp3" id="41_8k7o2"]
+[ext_resource type="PackedScene" uid="uid://b14n5bkiktsp4" path="res://Scenes/cams.tscn" id="cams"]
+[ext_resource type="Script" uid="uid://vovpklyhvo3g" path="res://Scripts/desk_clock.gd" id="desk_clock"]
+[ext_resource type="PackedScene" uid="uid://dfa70j3h36kav" path="res://Scenes/leftDoor.tscn" id="left"]
+[ext_resource type="PackedScene" uid="uid://cs62fgxmyq243" path="res://Scenes/vent.tscn" id="vent"]
+
+[sub_resource type="Gradient" id="Gradient_nkab7"]
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_vt8ts"]
+gradient = SubResource("Gradient_nkab7")
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_nkab7"]
+resource_name = "Monitor"
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_vvhy6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_ns551")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_0bxlt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_58qbg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_gnsnf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_06qyo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_3bgrf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_vt8ts")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_bbjgr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_jbexl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_sgmg2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_g6spl")
+}],
+"loop": 0,
+"name": &"Monitor",
+"speed": 24.0
+}]
+
+[sub_resource type="Shader" id="door_fit"]
+code = "shader_type canvas_item;
+// Map the moving panel inside the sloping opening, excluding atlas margins.
+varying vec2 panel;
+varying vec2 local_px;
+void vertex() {
+    local_px = VERTEX;
+    panel = step(vec2(0.0), VERTEX);
+}
+void fragment() {
+    float top = mix(0.232, 0.0, panel.x);
+    float base = mix(0.897, 1.0, panel.x);
+    float height = (panel.y - top) / (base - top);
+    if (height < 0.0 || height > 1.0) { discard; }
+    vec2 source_px = vec2(mix(-101.0, 67.0, panel.x),
+        mix(mix(-238.0, -323.0, panel.x), 357.0, height));
+    COLOR = texture(TEXTURE, UV + (source_px - local_px) * TEXTURE_PIXEL_SIZE);
+}"
+
+[sub_resource type="ShaderMaterial" id="door_material"]
+shader = SubResource("door_fit")
+
+[sub_resource type="Shader" id="mask_shader"]
+code = "shader_type canvas_item;
+
+uniform float progress : hint_range(0.0, 1.0) = 1.0;
+uniform vec4 mask_color : source_color = vec4(0.04, 0.04, 0.06, 0.94);
+uniform vec2 left_eye_uv = vec2(0.36, 0.48);
+uniform vec2 right_eye_uv = vec2(0.64, 0.48);
+uniform vec2 eye_radius = vec2(1.0, 1.0);
+
+void fragment() {
+	if (progress <= 0.001){
+		discard;
+	}
+	
+	vec2 uv = UV + vec2(0.0, (1.0 - progress) * 1.1);
+	
+	vec2 d_left = (uv - left_eye_uv)/ eye_radius;
+	vec2 d_right = (uv - right_eye_uv)/eye_radius;
+	
+	float hole_left = smoothstep(0.85, 1.05, length(d_left));
+	float hole_right = smoothstep(0.85, 1.05, length(d_right));
+	
+	float mask_alpha = min(hole_left, hole_right) * mask_color.a;
+	COLOR = vec4(mask_color.rgb, mask_alpha);
+}"
+
+[sub_resource type="ShaderMaterial" id="mask_mat"]
+shader = SubResource("mask_shader")
+shader_parameter/progress = 1.0
+shader_parameter/mask_color = Color(0.04, 0.04, 0.06, 0.94)
+shader_parameter/left_eye_uv = Vector2(0.36, 0.48)
+shader_parameter/right_eye_uv = Vector2(0.64, 0.48)
+shader_parameter/eye_radius = Vector2(1, 1)
+
+[node name="MainGame" type="Node2D" unique_id=177403260 node_paths=PackedStringArray("hacky", "racoon", "sally", "crab", "mime", "cams", "phantomb", "bear5")]
+self_modulate = Color(0.16304515, 0.16304515, 0.17832692, 1)
+script = ExtResource("1_0e3vx")
+swing_distance = 175.0
+game_over_scene = "uid://cekkmjfnk375g"
+hacky = NodePath("Hacky")
+racoon = NodePath("FrontOffice/Racoon")
+sally = NodePath("FrontOffice/SallyMouse")
+crab = NodePath("FrontOffice/Crab")
+mime = NodePath("Mime")
+cams = NodePath("CamSystem")
+phantomb = NodePath("FrontOffice/PhantomBear5")
+bear5 = NodePath("FrontOffice/Bear5")
+
+[node name="FrontOffice" parent="." unique_id=389498427 instance=ExtResource("1_l756w")]
+position = Vector2(-12, 16)
+scale = Vector2(0.75, 0.5)
+
+[node name="Light" type="PointLight2D" parent="FrontOffice" unique_id=1185724709]
+position = Vector2(-14.666668, -16)
+rotation = 0.18213572
+scale = Vector2(6.81237, 1.9917318)
+skew = -0.10046148
+texture = SubResource("GradientTexture2D_vt8ts")
+offset = Vector2(0, -270)
+texture_scale = 0.69
+
+[node name="PhantomBear5" parent="FrontOffice" unique_id=1710326114 node_paths=PackedStringArray("cams", "flash_light") instance=ExtResource("3_vt8ts")]
+position = Vector2(0, -100)
+scale = Vector2(0.9, 0.9)
+cams = NodePath("../../CamSystem")
+flash_light = NodePath("../FlashLight")
+
+[node name="DeskClock" type="Node2D" parent="FrontOffice" unique_id=34021073]
+z_index = 8
+position = Vector2(-216, 201)
+scale = Vector2(2.75, 4.125)
+script = ExtResource("desk_clock")
+
+[node name="ClosedMonitor" type="Sprite2D" parent="FrontOffice" unique_id=321841764]
+z_index = 9
+texture_filter = 1
+position = Vector2(9, 277)
+scale = Vector2(3.332, 4)
+texture = ExtResource("6_vvhy6")
+region_enabled = true
+region_rect = Rect2(100, 199, 55, 5)
+
+[node name="Monitor" type="AnimatedSprite2D" parent="FrontOffice" unique_id=299465733]
+visible = false
+z_index = 10
+position = Vector2(9.333, -120)
+scale = Vector2(3.332, 5)
+sprite_frames = SubResource("SpriteFrames_nkab7")
+animation = &"Monitor"
+frame = 11
+frame_progress = 1.0
+script = ExtResource("18_q6b2w")
+
+[node name="Flip" type="AudioStreamPlayer2D" parent="FrontOffice/Monitor" unique_id=193241477]
+stream = ExtResource("18_h0kr5")
+
+[node name="Racoon" parent="FrontOffice" unique_id=10206582 node_paths=PackedStringArray("right_door", "left_door") instance=ExtResource("4_18r40")]
+z_index = -1
+position = Vector2(750, 100)
+scale = Vector2(0.9, 0.9)
+right_door = NodePath("../RightDoor")
+left_door = NodePath("../LeftDoor")
+
+[node name="SallyMouse" parent="FrontOffice" unique_id=1836539862 node_paths=PackedStringArray("door") instance=ExtResource("4_0xqxu")]
+z_index = -1
+position = Vector2(-680, 180)
+door = NodePath("../LeftDoor")
+
+[node name="LeftDoor" parent="FrontOffice" unique_id=1704596350 node_paths=PackedStringArray("power") instance=ExtResource("left")]
+material = SubResource("door_material")
+position = Vector2(-699.5, 54)
+scale = Vector2(-1, 1.247)
+power = NodePath("../../PowerSystem")
+
+[node name="DoorSound" type="AudioStreamPlayer2D" parent="FrontOffice/LeftDoor" unique_id=231557003]
+stream = ExtResource("21_gy1md")
+
+[node name="RightDoor" parent="FrontOffice" unique_id=1022901469 node_paths=PackedStringArray("power") instance=ExtResource("3_bb2iq")]
+material = SubResource("door_material")
+position = Vector2(732, 54)
+scale = Vector2(0.995, 1.24)
+power = NodePath("../../PowerSystem")
+
+[node name="DoorSound" type="AudioStreamPlayer2D" parent="FrontOffice/RightDoor" unique_id=1406828720]
+stream = ExtResource("21_gy1md")
+
+[node name="Crab" parent="FrontOffice" unique_id=1347703913 node_paths=PackedStringArray("cams", "mask") instance=ExtResource("8_c78sm")]
+scale = Vector2(50, 50)
+cams = NodePath("../../CamSystem")
+mask = NodePath("../..")
+
+[node name="FlashLight" type="PointLight2D" parent="FrontOffice" unique_id=434744050 node_paths=PackedStringArray("backOffice", "power")]
+visible = false
+position = Vector2(16, -32)
+scale = Vector2(1.3333334, 2)
+texture = ExtResource("30_bbjgr")
+texture_scale = 2.0
+script = ExtResource("31_jbexl")
+backOffice = NodePath("../../BackOffice")
+power = NodePath("../../PowerSystem")
+
+[node name="Bear5" parent="FrontOffice" unique_id=1245322773 node_paths=PackedStringArray("cams") instance=ExtResource("25_g6spl")]
+z_index = -1
+position = Vector2(-700, 100)
+cams = NodePath("../../CamSystem")
+
+[node name="Vent" parent="FrontOffice" unique_id=1011798873 node_paths=PackedStringArray("power") instance=ExtResource("vent")]
+z_index = -1
+position = Vector2(-162, -260)
+scale = Vector2(0.5, 2)
+power = NodePath("../../PowerSystem")
+
+[node name="close" type="AudioStreamPlayer2D" parent="FrontOffice/Vent" unique_id=1159354148]
+stream = ExtResource("21_gy1md")
+
+[node name="RightVent" parent="FrontOffice" unique_id=1190471363 node_paths=PackedStringArray("power") instance=ExtResource("27_e2wre")]
+z_index = -1
+position = Vector2(430, -210)
+scale = Vector2(0.55, 2)
+power = NodePath("../../PowerSystem")
+
+[node name="close" type="AudioStreamPlayer2D" parent="FrontOffice/RightVent" unique_id=277719060]
+stream = ExtResource("21_gy1md")
+
+[node name="BackOffice" parent="." unique_id=1798506555 instance=ExtResource("2_pu3va")]
+visible = false
+position = Vector2(65, 9)
+
+[node name="Sprite2D" type="Sprite2D" parent="BackOffice" unique_id=908756074 node_paths=PackedStringArray("hacky")]
+position = Vector2(100, 100)
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("23_06qyo")
+script = ExtResource("24_3bgrf")
+hacky = NodePath("../../Hacky")
+
+[node name="Code" type="Label" parent="BackOffice/Sprite2D" unique_id=285954704]
+offset_left = -103.33334
+offset_top = -86.66666
+offset_right = 100.0
+offset_bottom = 23.0
+rotation = -0.05235988
+theme_override_colors/font_color = Color(0.011764706, 0.011764706, 0.011764706, 1)
+theme_override_font_sizes/font_size = 64
+
+[node name="HUD" type="CanvasLayer" parent="." unique_id=723323830]
+
+[node name="TurnWipe" type="ColorRect" parent="HUD" unique_id=167095024]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 0)
+metadata/_edit_use_anchors_ = true
+
+[node name="Mask" type="ColorRect" parent="HUD" unique_id=1516388952]
+visible = false
+material = SubResource("mask_mat")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=76475833]
+script = ExtResource("4_6j5ir")
+max_scroll_offset = 175.0
+
+[node name="Mime" parent="." unique_id=1107428513 instance=ExtResource("5_mgc0q")]
+position = Vector2(-4, 37)
+
+[node name="CamSystem" parent="." unique_id=1264876457 node_paths=PackedStringArray("sally", "hacky", "bear5", "frontVent", "rightVent", "power") instance=ExtResource("cams")]
+layer = 3
+sally = NodePath("../FrontOffice/SallyMouse")
+hacky = NodePath("../Hacky")
+bear5 = NodePath("../FrontOffice/Bear5")
+frontVent = NodePath("../FrontOffice/Vent")
+rightVent = NodePath("../FrontOffice/RightVent")
+power = NodePath("../PowerSystem")
+
+[node name="Jester" parent="CamSystem" unique_id=1896759146 instance=ExtResource("33_nkab7")]
+z_index = 5
+position = Vector2(600, 350)
+scale = Vector2(0.8, 0.8)
+
+[node name="JesterSpawnEffect" type="AudioStreamPlayer2D" parent="CamSystem/Jester" unique_id=1829090758]
+stream = ExtResource("37_3kmrm")
+
+[node name="PowerPercentage" type="Label" parent="CamSystem" unique_id=1131736935]
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 70.0
+offset_top = -108.0
+offset_right = 110.0
+offset_bottom = -85.0
+grow_vertical = 0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CamSystem" unique_id=747830794]
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 30.0
+offset_top = -68.0
+offset_right = 310.0
+offset_bottom = -28.0
+grow_vertical = 0
+
+[node name="TextureRect" type="TextureRect" parent="CamSystem/HBoxContainer" unique_id=71700803]
+layout_mode = 2
+texture = ExtResource("31_glqx2")
+expand_mode = 3
+
+[node name="TextureRect2" type="TextureRect" parent="CamSystem/HBoxContainer" unique_id=102368446]
+layout_mode = 2
+texture = ExtResource("32_gy1md")
+expand_mode = 3
+
+[node name="TextureRect3" type="TextureRect" parent="CamSystem/HBoxContainer" unique_id=1183508532]
+layout_mode = 2
+texture = ExtResource("33_h0kr5")
+expand_mode = 3
+
+[node name="TextureRect4" type="TextureRect" parent="CamSystem/HBoxContainer" unique_id=696617332]
+layout_mode = 2
+texture = ExtResource("34_8k7o2")
+expand_mode = 3
+
+[node name="SwitchCams" type="AudioStreamPlayer2D" parent="CamSystem" unique_id=946708643]
+stream = ExtResource("41_8k7o2")
+
+[node name="00(1)" type="Sprite2D" parent="." unique_id=936356692]
+position = Vector2(-462.1768, 464.55408)
+scale = Vector2(0.001981298, -0.003087125)
+texture = ExtResource("6_vvhy6")
+
+[node name="Hacky" parent="." unique_id=368349900 node_paths=PackedStringArray("cams") instance=ExtResource("11_i47ox")]
+cams = NodePath("../CamSystem")
+
+[node name="RadialLight" type="PointLight2D" parent="." unique_id=445711431]
+texture = ExtResource("30_bbjgr")
+offset = Vector2(0, -280)
+texture_scale = 3.9
+
+[node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=1472420320]
+top_level = true
+color = Color(0.28729492, 0.28729492, 0.28729483, 1)
+
+[node name="PowerSystem" type="Node2D" parent="." unique_id=883390332 node_paths=PackedStringArray("power_label", "usage1", "usage2", "usage3", "usage4")]
+position = Vector2(-12, 16)
+scale = Vector2(0.75, 0.5)
+script = ExtResource("28_evlxa")
+power_label = NodePath("../CamSystem/PowerPercentage")
+usage1 = NodePath("../CamSystem/HBoxContainer/TextureRect")
+usage2 = NodePath("../CamSystem/HBoxContainer/TextureRect2")
+usage3 = NodePath("../CamSystem/HBoxContainer/TextureRect3")
+usage4 = NodePath("../CamSystem/HBoxContainer/TextureRect4")
+
+[node name="Jumpscares" type="CanvasLayer" parent="." unique_id=1905484396 node_paths=PackedStringArray("jumpscare")]
+layer = 10
+script = ExtResource("34_q6b2w")
+jumpscare = NodePath("TextureRect")
+
+[node name="Backdrop" type="ColorRect" parent="Jumpscares" unique_id=1917772419]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.025, 0, 0, 1)
+
+[node name="TextureRect" type="TextureRect" parent="Jumpscares" unique_id=1357544502]
+texture_filter = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+expand_mode = 1
+stretch_mode = 5

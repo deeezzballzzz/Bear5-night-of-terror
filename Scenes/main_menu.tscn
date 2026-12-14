@@ -1,0 +1,103 @@
+[gd_scene format=3 uid="uid://cg7dn0ksqt3nq"]
+
+[ext_resource type="Script" uid="uid://oc5dg5ou1x6q" path="res://Scripts/main_menu.gd" id="1_28flt"]
+[ext_resource type="VideoStream" uid="uid://ghlo32lijake" path="res://Assets/starting_screen_visual.ogv" id="2_48xlc"]
+[ext_resource type="AudioStream" uid="uid://ci4667flm2rrv" path="res://Assets/eisoptrophobia-character-select-128-ytshorts.savetube.me.mp3" id="7_cp0ys"]
+[ext_resource type="Shader" uid="uid://c4knksju8y5ri" path="res://Scripts/menu_button.gdshader" id="button_art"]
+[ext_resource type="Texture2D" uid="uid://cluu4e0rn3d5t" path="res://Assets/Controls-Tab-normal.png" id="controls"]
+[ext_resource type="Script" uid="uid://rpb7sa1mv72a" path="res://Scripts/desk_controls.gd" id="desk_controls"]
+[ext_resource type="Texture2D" uid="uid://co2ay47pjliji" path="res://Assets/Start-game-normal.png" id="start"]
+
+[sub_resource type="ShaderMaterial" id="controls_style"]
+shader = ExtResource("button_art")
+shader_parameter/controls = true
+shader_parameter/expanded = false
+shader_parameter/highlighted = false
+shader_parameter/pressed = false
+
+[sub_resource type="ShaderMaterial" id="play_style"]
+shader = ExtResource("button_art")
+shader_parameter/controls = false
+shader_parameter/expanded = false
+shader_parameter/highlighted = false
+shader_parameter/pressed = false
+
+[node name="Main menu" type="Node2D" unique_id=1251622775 node_paths=PackedStringArray("play_button")]
+script = ExtResource("1_28flt")
+initial_scene = &"res://Scenes/selection_scene.tscn"
+play_button = NodePath("CanvasLayer/Button")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=104147571]
+
+[node name="Background" type="VideoStreamPlayer" parent="CanvasLayer" unique_id=1118296712]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+stream = ExtResource("2_48xlc")
+autoplay = true
+expand = true
+loop = true
+
+[node name="ControlsButton" type="TextureButton" parent="CanvasLayer" unique_id=989146675]
+texture_filter = 1
+material = SubResource("controls_style")
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -89.0
+offset_top = 28.0
+offset_right = 89.0
+offset_bottom = 68.0
+toggle_mode = true
+texture_normal = ExtResource("controls")
+stretch_mode = 0
+
+[node name="Dropdown" type="Control" parent="CanvasLayer" unique_id=1420974804]
+visible = false
+clip_contents = true
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -360.0
+offset_top = 78.0
+offset_right = 360.0
+offset_bottom = 78.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Controls" type="Control" parent="CanvasLayer/Dropdown" unique_id=191633370]
+anchors_preset = 0
+offset_right = 720.0
+offset_bottom = 206.0
+mouse_filter = 2
+script = ExtResource("desk_controls")
+
+[node name="Button" type="TextureButton" parent="CanvasLayer" unique_id=625755113]
+texture_filter = 1
+material = SubResource("play_style")
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -89.0
+offset_top = -20.0
+offset_right = 89.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+texture_normal = ExtResource("start")
+stretch_mode = 0
+
+[node name="Music" type="AudioStreamPlayer2D" parent="." unique_id=1881549404]
+stream = ExtResource("7_cp0ys")
+autoplay = true

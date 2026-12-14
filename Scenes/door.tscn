@@ -1,0 +1,148 @@
+[gd_scene format=3 uid="uid://bk4axirews7ut"]
+
+[ext_resource type="Script" uid="uid://dl1ja11h4yq3r" path="res://Scripts/door.gd" id="1_p0e35"]
+[ext_resource type="Texture2D" uid="uid://b4fr8v36u7bcf" path="res://Assets/PC _ Computer - Five Nights at Freddy's - The Office - Doors (1) (1).png" id="2_fahql"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ab4ky"]
+atlas = ExtResource("2_fahql")
+region = Rect2(0, 80, 250, 720)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a43ba"]
+atlas = ExtResource("2_fahql")
+region = Rect2(250, 80, 250, 720)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_burcv"]
+atlas = ExtResource("2_fahql")
+region = Rect2(500, 80, 250, 720)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kj2pw"]
+atlas = ExtResource("2_fahql")
+region = Rect2(750, 80, 250, 720)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8c32u"]
+atlas = ExtResource("2_fahql")
+region = Rect2(1000, 80, 250, 720)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ovubi"]
+atlas = ExtResource("2_fahql")
+region = Rect2(1250, 80, 250, 720)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sl2j7"]
+atlas = ExtResource("2_fahql")
+region = Rect2(1500, 80, 250, 720)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ihyep"]
+atlas = ExtResource("2_fahql")
+region = Rect2(250, 800, 250, 720)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gkskb"]
+atlas = ExtResource("2_fahql")
+region = Rect2(500, 800, 250, 720)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_33pem"]
+atlas = ExtResource("2_fahql")
+region = Rect2(750, 800, 250, 720)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fcdbd"]
+atlas = ExtResource("2_fahql")
+region = Rect2(1000, 800, 250, 720)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d8qbc"]
+atlas = ExtResource("2_fahql")
+region = Rect2(1250, 800, 250, 720)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xmy4h"]
+atlas = ExtResource("2_fahql")
+region = Rect2(1500, 800, 250, 720)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pjbwk"]
+atlas = ExtResource("2_fahql")
+region = Rect2(250, 1520, 250, 720)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kte7p"]
+atlas = ExtResource("2_fahql")
+region = Rect2(500, 1520, 250, 720)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jfrpf"]
+atlas = ExtResource("2_fahql")
+region = Rect2(750, 1520, 250, 720)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jg5ow"]
+atlas = ExtResource("2_fahql")
+region = Rect2(1000, 1520, 250, 720)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dur4n"]
+atlas = ExtResource("2_fahql")
+region = Rect2(0, 800, 250, 720)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_hn37m"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ab4ky")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a43ba")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_burcv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kj2pw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8c32u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ovubi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sl2j7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ihyep")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gkskb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_33pem")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fcdbd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d8qbc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xmy4h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pjbwk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kte7p")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jfrpf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jg5ow")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dur4n")
+}],
+"loop": false,
+"name": &"doorOpen",
+"speed": 60.0
+}]
+
+[node name="Door" type="Node2D"]
+script = ExtResource("1_p0e35")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(12.999999, -28.000061)
+scale = Vector2(0.95600003, 0.45555553)
+use_parent_material = true
+sprite_frames = SubResource("SpriteFrames_hn37m")
+animation = &"doorOpen"

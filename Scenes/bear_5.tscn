@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://dyga5taqkixhi"]
+
+[ext_resource type="Script" uid="uid://b8wj5nqjeygv6" path="res://Scripts/bear_5.gd" id="1_ffwbk"]
+[ext_resource type="Texture2D" uid="uid://cxgbts5ahpp5e" path="res://Assets/bear5OfficeSprite.webp" id="2_nn0xs"]
+
+[node name="Bear5" type="Node2D" unique_id=1245322773]
+script = ExtResource("1_ffwbk")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1578404501]
+texture = ExtResource("2_nn0xs")

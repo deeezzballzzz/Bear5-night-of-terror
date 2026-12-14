@@ -1,0 +1,22 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://Scenes/GameOver.tscn" id="1_result"]
+[ext_resource type="Texture2D" uid="uid://dh0mbba4ugkky" path="res://Assets/win_screen.webp" id="2_win"]
+
+[ext_resource type="Script" path="res://Scripts/win_confetti.gd" id="3_confetti"]
+
+[node name="WinScreen" instance=ExtResource("1_result")]
+
+[node name="Artwork" parent="." index="1"]
+texture = ExtResource("2_win")
+
+[node name="Confetti" type="Control" parent="."]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("3_confetti")

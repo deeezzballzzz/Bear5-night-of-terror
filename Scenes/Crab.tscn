@@ -1,0 +1,49 @@
+[gd_scene load_steps=0 format=3 uid="uid://dv42y2n4x5xpl"]
+
+[ext_resource type="Texture2D" uid="uid://fbes82qpix55" path="res://Assets/Crab Sprite Sheet.png" id="1_03ywb"]
+[ext_resource type="Script" uid="uid://c7iaxgmmkdklu" path="res://Scripts/crab.gd" id="2_ip4u0"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xturp"]
+atlas = ExtResource("1_03ywb")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oteuq"]
+atlas = ExtResource("1_03ywb")
+region = Rect2(32, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2xbrt"]
+atlas = ExtResource("1_03ywb")
+region = Rect2(64, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hp48x"]
+atlas = ExtResource("1_03ywb")
+region = Rect2(96, 32, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_hn37m"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xturp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oteuq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2xbrt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hp48x")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 5.0
+}]
+
+[node name="Crab" type="Node2D" unique_id=1304485733]
+script = ExtResource("2_ip4u0")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1281774847]
+sprite_frames = SubResource("SpriteFrames_hn37m")
+animation = &"walk"
+autoplay = "walk"
+frame_progress = 0.67549765

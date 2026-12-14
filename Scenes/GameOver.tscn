@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://cekkmjfnk375g"]
+
+[ext_resource type="Script" uid="uid://ddfefpoh425tb" path="res://Scripts/game_over.gd" id="1_m5628"]
+
+[ext_resource type="Texture2D" uid="uid://dqvn8pjrt0wuw" path="res://Assets/game over screen.webp" id="2_art"]
+
+[node name="Control" type="Control" unique_id=1990945001]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_m5628")
+main_menu = "uid://cg7dn0ksqt3nq"
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1968848270]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="Artwork" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_art")
+expand_mode = 1
+stretch_mode = 5
